@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f651b3ad190a37a44a242630a3595f5c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tilePrefab: {fileID: 8039923120063189385, guid: 7e289ae26fb9bee479bedaf5577c6188, type: 3}
+  - whitePiecePrefab: {fileID: 298134511674332896, guid: ab4742eacff9ea2408d8d020c864913d, type: 3}
+  - blackPiecePrefab: {fileID: 6922892946937318662, guid: 0863cdeb48374d24cbd683c888dc2b98, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
